@@ -30,7 +30,7 @@ KnowTime is a web application whose goal is to help students develop long-term o
 * ​a community forum, and 
 * ​information on study and mental health resources. 
 
-With these features, KnowTime will provide students the tools they need to learn time management skills and a supportive, encouraging environment to complete their coursework.
+With these features, KnowTime will provide students the tools they need to learn time management skills and a supportive, encouraging environment to complete their coursework (Team Gold, 2024).
 
 ***
 
