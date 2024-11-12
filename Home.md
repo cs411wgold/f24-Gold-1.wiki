@@ -50,6 +50,7 @@ With these features, KnowTime will provide students the tools they need to learn
 ### Important Links
 
 * GitHub Repository for Prototype: [https://github.com/cs411wgold/f24-Gold-1](https://github.com/cs411wgold/f24-Gold-1)
-* GitHub Pages Team Website: [https://github.com/lkeat003/cs411-pages-gold](https://github.com/lkeat003/cs411-pages-gold)
+* GitHub Pages Team Website Repo: [https://github.com/lkeat003/cs411-pages-gold](https://github.com/lkeat003/cs411-pages-gold)
+* GitHub Pages Team Website: [https://lkeat003.github.io/cs411-pages-gold/](https://lkeat003.github.io/cs411-pages-gold/)
 
 
