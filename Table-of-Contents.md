@@ -1,4 +1,4 @@
-**Authors:** Angel Mercado, Gabby Ramirez, & Steven Chen
+**Authors:** Angel Mercado & Gabby Ramirez
 
 Home<br>
 References<br>
