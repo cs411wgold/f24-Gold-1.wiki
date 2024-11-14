@@ -1,3 +1,4 @@
+**Author:** Lauren Keating
 # KnowTime Pomodoro Timer
 
 ## Default Timer
