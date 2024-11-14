@@ -1,4 +1,4 @@
-***Author**: Steven Chen
+**Author**: Steven Chen
 
 # How to Sign Up
 Introduction
