@@ -1,5 +1,18 @@
-**Authors:** Angel Mercado
+**Authors:** Angel Mercado & Gabby Ramirez
 
-***
-
-### Table of Contents
+Home<br>
+References<br>
+Glossary & Definitions<br>
+Table of Contents<br>
+Features<br>
+* Signing Up & Logging In<br>
+* Social Media<br>
+* Calendar<br>
+* Pomodoro Timer<br>
+* Task Board<br>
+* Study Time Tracker<br>
+* Grade Tracker<br>
+* Study Plan<br>
+* Mental Health & Academic Resources<br>
+* Points System<br>
+* Forums<br>
