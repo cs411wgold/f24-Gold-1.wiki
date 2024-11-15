@@ -1,4 +1,4 @@
-**Authors:** Kyle Munoz, Gabby Ramirez, and Reggie Pinder
+**Authors:** Kyle Munoz, Gabby Ramirez, & Reggie Pinder
 
 ***
 
