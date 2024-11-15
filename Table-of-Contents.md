@@ -7,6 +7,7 @@ Table of Contents<br>
 Features<br>
 * Signing Up & Logging In<br>
 * Social Media<br>
+* Profile<br>
 * Calendar<br>
 * Pomodoro Timer<br>
 * Task Board<br>
