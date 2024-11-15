@@ -1,23 +1,23 @@
 * ### [Home][home]
-* [Table of Contents][toc]
-* [References][ref]
-* [Glossary][glossary]
-* Features
-    * [Account Management][account]
-        * [Signing Up & Logging In][sign]
-    * Social Media
-        * [Forums][forum]
-        * [Adding & Blocking Users][users]
-    * Study Tools
-        * [Calendar][calendar]
-        * [Pomodoro Timer][timer]
-        * [Task Board][task]
-        * [Study Plan][studyPlan]
-    * Progress Tracking
-        * [Study Time Tracker][study]
-        * [Grade Tracker][grades]
-    * [Mental Health & Academic Resources][resource]
-    * [Points System][points]
+* ### [Table of Contents][toc]
+* ### [References][ref]
+* ### [Glossary][glossary]
+* ### Features
+    * ### [Account Management][account]
+        * ### [Signing Up & Logging In][sign]
+    * ### Social Media
+        * ### [Forums][forum]
+        * ### [Adding & Blocking Users][users]
+    * ### Study Tools
+        * ### [Calendar][calendar]
+        * ### [Pomodoro Timer][timer]
+        * ### [Task Board][task]
+        * ### [Study Plan][studyPlan]
+    * ### Progress Tracking
+        * ### [Study Time Tracker][study]
+        * ### [Grade Tracker][grades]
+    * ### [Mental Health & Academic Resources][resource]
+    * ### [Points System][points]
     
 [account]:https://github.com/cs411wgold/f24-Gold-1/wiki/Account-Management
 [users]:https://github.com/cs411wgold/f24-Gold-1/wiki/Adding-&-Blocking-Users
