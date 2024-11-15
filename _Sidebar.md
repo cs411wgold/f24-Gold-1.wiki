@@ -1,4 +1,4 @@
-* [Home][home]
+* ### [Home][home]
 * [Table of Contents][toc]
 * [References][ref]
 * [Glossary][glossary]
