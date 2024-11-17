@@ -13,7 +13,7 @@ Students often struggle with time management.  Studies have demonstrated that 78
 * ​poor diet, 
 * ​and an increased risk of dropping out of school (College Success Plan, n.d.). 
 
-Along with potentially experience these side effects, poor time management can also lead to burnout, lack of motivation, and feeling overwhelmed (T. Kennedy, personal communication, Feb 13, 2024).
+Along with potentially experiencing these side effects, poor time management can also lead to burnout, lack of motivation, and feeling overwhelmed (T. Kennedy, personal communication, Feb 13, 2024).
 
 ***
 
