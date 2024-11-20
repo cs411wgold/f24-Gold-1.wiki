@@ -2,4 +2,3 @@
 
 ### Study Sessions
 ### Registered Courses
-### Settings
