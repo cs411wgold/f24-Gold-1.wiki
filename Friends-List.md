@@ -2,4 +2,4 @@
 
 ### Adding Friends
 
-### Blocking Users
+### Messaging
