@@ -5,6 +5,7 @@
 * ### Features
     * ### [Account Management][account]
         * ### [Signing Up & Logging In][sign]
+        * ### [Settings][settings]
     * ### Social Media
         * ### [Forums][forum]
         * ### [Friends List][users]
@@ -40,3 +41,4 @@
 [points]:https://github.com/cs411wgold/f24-Gold-1/wiki/Points-System
 [block]:https://github.com/cs411wgold/f24-Gold-1/wiki/Blocking-Users
 [contact]:https://github.com/cs411wgold/f24-Gold-1/wiki/Contact-Us
+[settings]:https://github.com/cs411wgold/f24-Gold-1/wiki/Settings
