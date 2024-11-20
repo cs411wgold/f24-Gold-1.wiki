@@ -23,7 +23,7 @@
     * ### [Contact Us][contact]
     
 [account]:https://github.com/cs411wgold/f24-Gold-1/wiki/Account-Management
-[users]:https://github.com/cs411wgold/f24-Gold-1/wiki/Adding-&-Blocking-Users
+[users]:https://github.com/cs411wgold/f24-Gold-1/wiki/Friends-List
 [home]:https://github.com/cs411wgold/f24-Gold-1/wiki
 [toc]:https://github.com/cs411wgold/f24-Gold-1/wiki/Table-of-Contents
 [ref]:https://github.com/cs411wgold/f24-Gold-1/wiki/References
