@@ -2,6 +2,8 @@
 
 KnowTime's Contact Us page allows users of all kinds to communicate with KnowTime's team.  Through the Contact Us page, users can make suggestions, ask questions, request for their account to be deleted, or make KnowTime's team aware of any technical issues.  Both users with accounts or visitors to the application are able to submit messages through the Contact Us page.  
 
+***
+
 ### Logged Out User / Visitor Contact Us
 Below is the Contact Us form a logged out user or visitor would see.  KnowTime does not require users to have an account to offer insight or ask questions about the application.  Notable areas are indicated by red box and red number.<br>
 ![logged_out_contact_us2](https://github.com/user-attachments/assets/c7381cb3-3845-4637-9c2e-65ce95b61b87)<br>
@@ -10,6 +12,9 @@ Below is the Contact Us form a logged out user or visitor would see.  KnowTime d
 3. The content of the message can be entered here.  If needed, the box can be stretched in the bottom left corner.
 4. When the visitor is ready to send the message to KnowTime, they can click on the Submit button here.
 5. The footer at the bottom of the page includes links to the visitor About Us page and to the visitor Contact Us page itself.<br>
+
+***
+
 ### Logged In Contact Us
 Below is an image of what a logged in user would see for the Contact Us form.
 ![logged_in_contact_us](https://github.com/user-attachments/assets/b0fc8a77-8e07-44ed-bb93-f0fbfc6bec8a)<br>
