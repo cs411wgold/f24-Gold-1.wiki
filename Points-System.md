@@ -13,7 +13,7 @@ To learn more about KnowTime's timer and how it works, please visit our [Pomodor
 Points can be viewed at two locations:  the achievements page and the profile page.
 ### Profile Page
 The profile page is displayed below.  Areas of interest are highlighted by a red box and red number. Information on each area will be described next to their corresponding number.
-![profile](https://github.com/user-attachments/assets/f86cc049-3403-4d4a-a523-6a1dd9a50012)
+![profile2](https://github.com/user-attachments/assets/279a305a-dba6-4973-96a7-2375d94db00f)
 1. KnowTime's header for logged in users. Users are able to access KnowTime's other features from here.
 2. To access the Profile page, click on the Settings drop down menu located on KnowTime's header.  After clicking on Settings, the drop down menu will open displaying the Profile button.  Clicking on the Profile button will redirect the user to the Profile page.
 3. At the top of the profile window under the avatar and username, the total number of minutes studied as well as total points collected will be displayed.  
