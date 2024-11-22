@@ -38,3 +38,9 @@ KnowTime's default timer uses 25 minutes of study time, then a 5 minute break. E
 
 ## Earning points
 By using the Pomodoro Timer, you will automatically earn points.  To learn more about the points system, such as where to view them and what they can be used for, please visit the [Profile](https://github.com/cs411wgold/f24-Gold-1/wiki/Points-System) page of the Wiki.
+
+## Viewing completed sessions
+#  All study sessions will be saved and viewable in the user profile.
+1) In the header, click Settings. 
+2) Then, click Profile.
+3) Lastly, click Study Sessions.
