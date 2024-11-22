@@ -1,4 +1,4 @@
-**Author:** Lauren Keating
+**Authors:** Lauren Keating & Gabby Ramirez
 # KnowTime Pomodoro Timer
 KnowTime will feature a Pomodoro Timer, which is a well-researched technique that can help reduce burnout. By taking consistent breaks, the student is less likely to be burnt out, while still getting work done. 
 
@@ -37,4 +37,4 @@ KnowTime's default timer uses 25 minutes of study time, then a 5 minute break. E
 4) You will be prompted to enter how many minutes you would like to have a long break for. You must enter a number within the provided range. Click OK when you have entered your long break time.
 
 ## Earning points
-By using the Pomodoro Timer, you will automatically earn points which can be viewed on the [Profile](https://github.com/cs411wgold/f24-Gold-1/wiki/Points-System) page.
+By using the Pomodoro Timer, you will automatically earn points.  To learn more about the points system, such as where to view them and what they can be used for, please visit the [Profile](https://github.com/cs411wgold/f24-Gold-1/wiki/Points-System) page of the Wiki.
