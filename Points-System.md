@@ -1,4 +1,4 @@
-**Author:** Gabby Ramirez
+**Authors:** Gabby Ramirez & Lauren Keating
 
 KnowTime will feature a points system that will gamify the studying process for students.  By gamifying studying, KnowTime hopes to increase motivation and make studying more enjoyable.
 
@@ -16,7 +16,7 @@ The profile page is displayed below.  Areas of interest are highlighted by a red
 ![profile2](https://github.com/user-attachments/assets/279a305a-dba6-4973-96a7-2375d94db00f)
 1. KnowTime's header for logged in users. Users are able to access KnowTime's other features from here.
 2. To access the Profile page, click on the Settings drop down menu located on KnowTime's header.  After clicking on Settings, the drop down menu will open displaying the Profile button.  Clicking on the Profile button will redirect the user to the Profile page.
-3. At the top of the profile window under the avatar and username, the total number of minutes studied as well as total points collected will be displayed.  
+3. At the top of the profile window under the avatar and username, the total number of hours studied as well as total points collected will be displayed.  
 4. To access the Achievements page, it is necessary to navigate to the Profile page and click on the Achievements button.
 
 ***
