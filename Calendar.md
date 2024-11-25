@@ -12,6 +12,7 @@ Clickable Assignments: Assignments with associated links (parsed from their desc
 2. Integration with Backend
 API: The calendar fetches assignment data from the backend endpoint:
 http://127.0.0.1:8000/assignments/
+
 Data Parsing: The API provides assignment details such as:
 id: Unique identifier for the assignment.
 name: Assignment title.
