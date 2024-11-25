@@ -7,10 +7,10 @@ KnowTime will feature a Pomodoro Timer, which is a well-researched technique tha
 2. To access the Pomodoro Timer page, click on the Study drop down menu located on KnowTime's header. After clicking on Study, the drop down menu will open displaying the Timer button. Clicking on the Timer button will redirect the user to the Timer page.
 3. This is the main Pomodoro timer interface.
 4. This is the default timer button. 
-5) This is the Custom Pomodoro timer button. It will allow students to make custom timers. 
-6) This will start the current timer.
-7) This will pause the current timer.
-8) This will  stop the current timer.
+5. This is the Custom Pomodoro timer button. It will allow students to make custom timers. 
+6. This will start the current timer.
+7. This will pause the current timer.
+8. This will  stop the current timer.
 
 ## Selecting a Task
 
@@ -22,19 +22,19 @@ Before the timer can be started or configured, the student must select the task 
 KnowTime's default timer uses 25 minutes of study time, then a 5 minute break. Every 4 sessions the student will be given a 20 minute break instead of a short 5 minute break.
 
 ## Creating a Custom Timer
-1) Click the Custom Pomodoro button, labeled as number 5 above.
+1. Click the Custom Pomodoro button, labeled as number 5 above.
 ![image](https://github.com/user-attachments/assets/f4513aec-c6ae-4eb0-897d-c8abc13b082c)
 
-2) You will be prompted to enter how many minutes you would like to study for. You must enter a number within the provided range. Click OK when you have entered your study time.
+2. You will be prompted to enter how many minutes you would like to study for. You must enter a number within the provided range. Click OK when you have entered your study time.
 
 ![image](https://github.com/user-attachments/assets/31a73b0f-bdf5-47f5-a98e-dc20e51d9a68)
 
-3) You will be prompted to enter how many minutes you would like to have a short break for. You must enter a number within the provided range. Click OK when you have entered your short break time.
+3. You will be prompted to enter how many minutes you would like to have a short break for. You must enter a number within the provided range. Click OK when you have entered your short break time.
 
 ![image](https://github.com/user-attachments/assets/66d09d5a-f6c4-46da-96bb-b16487175c4b)
 
 
-4) You will be prompted to enter how many minutes you would like to have a long break for. You must enter a number within the provided range. Click OK when you have entered your long break time.
+4. You will be prompted to enter how many minutes you would like to have a long break for. You must enter a number within the provided range. Click OK when you have entered your long break time.
 
 ## Earning points
 By using the Pomodoro Timer, you will automatically earn points.  To learn more about the points system, such as where to view them and what they can be used for, please visit the [Profile](https://github.com/cs411wgold/f24-Gold-1/wiki/Points-System) page of the Wiki.
