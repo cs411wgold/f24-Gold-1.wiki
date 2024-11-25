@@ -22,5 +22,11 @@ Drag and drop tasks between columns to update their status. For example, move a 
 # Tagging Task
 Users can assign color-coded tags to tasks for better categorization. The background of a task changes to match the color of its selected tag, providing a visually appealing and intuitive way to organize tasks.
 
+# Editing Tag
+Users can edit any tag made and the changes are updated to the database.
+
+# Deleting Tag
+Users can delete a tag and the changes are updated to the database.
+
 # Removing Task
 Click the "Delete" button on any task to remove it from the board and database.
