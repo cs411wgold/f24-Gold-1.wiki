@@ -13,13 +13,13 @@ Clickable Assignments: Assignments with associated links (parsed from their desc
 API: The calendar fetches assignment data from the backend endpoint:
 http://127.0.0.1:8000/assignments/
 
-Data Parsing: The API provides assignment details such as:
+3. Data Parsing: The API provides assignment details such as:
 id: Unique identifier for the assignment.
 name: Assignment title.
 description: Contains links to assignment resources.
 due_date: Date when the assignment is due.
 
-3. Interactive Elements
+4. Interactive Elements
 Previous and Next Navigation: Buttons allow users to navigate between months.
 Dynamic Task Adding: Tasks can be added manually for specific dates and saved locally or to the backend.
 Color-Coded Tags: Tags can be associated with assignments, and the calendar dynamically reflects the tag’s color on the respective date.
