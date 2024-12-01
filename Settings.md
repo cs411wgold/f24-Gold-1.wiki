@@ -4,7 +4,8 @@ This section will explore the settings section. In the settings page,  users wil
 
 ***
 **Navigate to Settings Page**
-![settingsnavigation](https://github.com/user-attachments/assets/7b123228-d1a1-43d6-934a-b6a026a02d09)
+![settingsnavigation](https://github.com/user-attachments/assets/2390df15-c826-4a0c-84db-3c9c29ca338c)
+
 
 
 1. Knowtime's header for logged in students. Users are able to access KnowTime's other features from here.
