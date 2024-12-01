@@ -40,4 +40,8 @@ This section will explore the settings section. In the settings page,  users wil
 5. Confirm your Password
 6. Click the submit button.
 ***
-**View Terms & Conditions**
+**View Terms & Condions**
+![viewterms](https://github.com/user-attachments/assets/aaa357ed-467f-41d4-8b11-b96a93451cbd)
+
+1. Click on Terms and Conditions.
+
