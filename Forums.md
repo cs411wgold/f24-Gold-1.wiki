@@ -15,7 +15,7 @@ The forums page is displayed below with points of interest being highlighted wit
 4. Here is the link to the Study Help forum and a link to the latest post in the Study Help forum along with the user who posted it.
 5. Here is the link to the Science forum and a link to the latest post in the Science forum along with the user who posted it.
 6. Here is the link to the English forum and a link to the latest post in the English forum along with the user who posted it.
-7. This is KnowTime's footer for logged-in students. Users can access the About Us and Contact Us pages here.
+7. This is KnowTime's footer for logged-in users. Users can access the About Us and Contact Us pages here.
 
 ***
 
