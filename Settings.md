@@ -1,6 +1,6 @@
 **Author:** Gabby Ramirez, Kyle Munoz
 
-This section will explore the settings section. In the settings page,  users will able to to see change thier time zone, view terms & conditions, change email, change password, and view friends and blocked lists.
+This section will explore the settings section. In the settings page,  users will able to change thier time zone, view terms & conditions, change email, change password, and view friends and blocked lists.
 
 ***
 **Navigate to Settings Page**
@@ -40,7 +40,7 @@ This section will explore the settings section. In the settings page,  users wil
 5. Confirm your Password
 6. Click the submit button.
 ***
-**View Terms & Condions**
+**View Terms & Conditions**
 ![viewterms](https://github.com/user-attachments/assets/aaa357ed-467f-41d4-8b11-b96a93451cbd)
 
 1. Click on Terms and Conditions.
