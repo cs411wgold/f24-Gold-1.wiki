@@ -14,6 +14,8 @@ This section will explore the settings section. In the settings page,  users wil
 
 ***
 **Public Profile**
+![public_profile](https://github.com/user-attachments/assets/17d4ee3b-bec3-4775-8a7c-f88e899e915b)
+
 1. Click on Public Profile
 2. Click on the dropdown arrow below time zone
 3. Chose a time zone
