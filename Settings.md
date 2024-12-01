@@ -22,6 +22,8 @@ This section will explore the settings section. In the settings page,  users wil
 4. Save Changes.
 ***
 **Account Change Email**
+![change_password](https://github.com/user-attachments/assets/436ca578-2f3d-43fe-b5bc-aa6664c81866)
+
 1. Click on Account
 2. Click on Change Email
 3. Enter current email
