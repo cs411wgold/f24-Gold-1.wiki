@@ -1,6 +1,6 @@
 **Author:** Gabby Ramirez & Angel Mercado
 
-KnowTime will have a community forums page that allows users to access forums on different academic subjects, such as Science and Math. Users will be able to interact with each other through these forums and assist each other with any questions they may have. 
+KnowTime features a community forums page that allows users to access forums on different academic subjects, such as Science and Math. Users can interact with each other through these forums and assist each other with any questions they may have. 
 
 
 ***
@@ -25,7 +25,7 @@ Below you will find example posts for the History forum and examples of how a us
 ![posts](https://github.com/user-attachments/assets/298b63a9-260a-464c-83dc-7a1ff284e02d)
 1. This is KnowTime's header for logged-in users. Users can access the other features of KnowTime here.
 2. This dropdown will allow users to sort the posts by oldest and newest, as well as by the most upvoted. 
-3. This is an example of a forum post. The user can upvote or down a post by clicking on either the arrow facing up or the arrow facing down. The same also applies to replies. This post has already been upvoted for demonstration. There is also a subscribe button with a blue bell icon which when clicked on will notify the user when there are new replies and edits to the replies or post. The student will also be notified if a reply or the post itself is deleted. 
+3. This is an example of a forum post. The user can upvote or down a post by clicking on either the arrow facing up or the arrow facing down. The same also applies to replies. This post has already been upvoted for demonstration. There is also a subscribe button with a blue bell icon which when clicked on will notify the user when there are new replies and edits to the replies or post. The user will also be notified if a reply or the post itself is deleted. 
 4. These are examples of replies to the post with one being upvoted and downvoted by the current user for demonstration. 
 5. Here the user has clicked on the reply button at the bottom right of this reply to the post. A window has now opened where the user can type out a response and submit the reply by clicking on the blue submit reply button. 
 
@@ -39,17 +39,17 @@ The user can receive notifications for a post by clicking the subscribe button. 
 ***
 
 ### Create a Post
-Users will be able to create their posts at the bottom of the page. The user will give the post a title and write the content for it. The post can be submitted by clicking on the blue submit post button.
+Users can create their posts at the bottom of the page. The user will give the post a title and write the content for it. The post can be submitted by clicking on the blue submit post button.
 
 ![createPost](https://github.com/user-attachments/assets/1a716309-ece8-4e37-af72-caef4dea1e1a)
-Once users have created a post, they will have the ability to edit, delete, or reply to their own post. This also applies to replies users make as well.
+Once users have created a post, they can edit, delete, or reply to their own post. This also applies to replies users make as well.
 
 ![studentPost](https://github.com/user-attachments/assets/f4262fe8-13d3-4d99-a4b9-9df6f0c1b9eb)
 
 ***
 
 ### Pagination
-Each forum will have a maximum of five posts per page. After that, a new page will be created and the user will be able to switch between them. 
+Each forum will have a maximum of five posts per page. After that, a new page will be created and the user can switch between them. 
 
 ![pagination](https://github.com/user-attachments/assets/8f4d3993-b037-41ff-9aef-376f324b021f)
 
