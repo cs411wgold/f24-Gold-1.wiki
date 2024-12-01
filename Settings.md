@@ -31,6 +31,8 @@ This section will explore the settings section. In the settings page,  users wil
 5. Click the submit button.
 
 **Account Change Password**
+![change_em](https://github.com/user-attachments/assets/9e1c8430-53ba-492b-860c-7e51ecadaecf)
+
 1. Click on Account
 2. Click on Change Password
 3. Enter Current Password
