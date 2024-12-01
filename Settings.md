@@ -23,6 +23,11 @@ This section will explore the settings section. In the settings page,  users wil
 5. Click the submit button.
 
 **Account Change Password**
-
+1. Click on Account
+2. Click on Change Password
+3. Enter Current Password
+4. Enter New Password
+5. Confirm your Password
+6. Click the submit button.
 ***
 **View/Manage Users**
