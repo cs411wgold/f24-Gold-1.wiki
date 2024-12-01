@@ -11,9 +11,18 @@ This section will explore the settings section. In the settings page,  users wil
 ***
 **Public Profile**
 1. Click on Public Profile
+2. Click on the dropdown arrow below time zone
+3. Chose a time zone
+4. Save Changes.
 ***
-**Account**
+**Account Change Email**
+1. Click on Account
+2. Click on Change Email
+3. Enter current email
+4. Enter new email
+5. Click the submit button.
 
+**Account Change Password**
 
 ***
-**View/Manage Users
+**View/Manage Users**
