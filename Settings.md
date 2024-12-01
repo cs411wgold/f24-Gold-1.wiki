@@ -30,5 +30,4 @@ This section will explore the settings section. In the settings page,  users wil
 5. Confirm your Password
 6. Click the submit button.
 ***
-**View/Manage Users**
-**Friends List**
+**View Terms & Conditions**
