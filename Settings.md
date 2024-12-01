@@ -31,3 +31,4 @@ This section will explore the settings section. In the settings page,  users wil
 6. Click the submit button.
 ***
 **View/Manage Users**
+**Friends List**
