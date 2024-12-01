@@ -9,7 +9,7 @@ KnowTime will have a community forums page that allows students to access forums
 The forums page is displayed below with points of interest being highlighted with a red box and a number associated with it. Each highlighted area will be explained next to the corresponding number.
 
 ![forums](https://github.com/user-attachments/assets/87c8204d-093e-4bb6-bca7-41d05f54039f)
-1. This is KnowTime's header for logged-in users. Students will be able to access the other features of KnnowTime here.
+1. This is KnowTime's header for logged-in users. Students will be able to access the other features of KnowTime here.
 2. Here is the link to the Math forum and a link to the latest post in the Math forum along with the user who posted it.
 3. Here is the link to the History forum and a link to the latest post in the History forum along with the user who posted it.
 4. Here is the link to the Study Help forum and a link to the latest post in the Study Help forum along with the user who posted it.
