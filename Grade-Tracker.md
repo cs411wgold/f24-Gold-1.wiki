@@ -15,5 +15,4 @@ The Grade Tracker displays a visualization of grades alongside tracked study tim
 
 <img width="928" alt="image" src="https://github.com/user-attachments/assets/5b3ae178-7752-4d3e-97d3-9e7e6787cdee">
 
-<img width="1215" alt="image" src="https://github.com/user-attachments/assets/1d0532b5-d769-4c95-9c86-37902416cd44">
-
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/e056f5ea-33e9-4be9-bf2d-b4155fbb6780">
