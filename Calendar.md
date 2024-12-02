@@ -46,7 +46,7 @@ Clicking on an assignment opens the related page if a valid link exists.
 Users can view or modify additional task details.
 
 # Adding a Task
-Students can manually add tasks to their calendar by clicking the space within the date they desire to add the task to. 
+Students can manually add tasks to their calendar by clicking the space within the date they desire to add the task. 
 ![calendar2](https://github.com/user-attachments/assets/e5bb6424-cc00-44aa-aac5-ea2e49f0b18c)
 1. Enter a task description.
 2. Enter a start time for the task.
