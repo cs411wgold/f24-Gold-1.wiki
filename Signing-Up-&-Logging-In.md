@@ -6,6 +6,7 @@ Introduction
 This page details the process for new users to sign up and create an account. By signing up, users can access personalized features of the application.
 
 ## Signup Steps
+![signup](https://github.com/user-attachments/assets/20654536-d479-4194-afe7-34c7cfbdb71c)
 * Navigate to the Signup Page: Access the signup screen from the app or website.
 * Enter Required Information:
 * Username: Create a unique username for identification.
@@ -24,6 +25,7 @@ Introduction
 After signing up, users can log in to access their accounts using the credentials they created.
 
 ## Login Steps
+![login](https://github.com/user-attachments/assets/2fbccbe3-0683-4f5f-8c5f-8b5cdc1da587)
 * Navigate to the Login Page: Open the app or website and go to the login screen.
 * Enter Email: Type the email address used during the signup process.
 * Enter Password: Input the password created at signup.
