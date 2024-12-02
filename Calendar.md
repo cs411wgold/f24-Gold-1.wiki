@@ -2,6 +2,8 @@
 
 # Knowtime Calendar
 The Calendar Feature is an integral part of the KnowTime application, designed to help users visualize assignments, tasks, and deadlines in an organized, date-specific format. Assignments are automatically fetched from the backend and displayed on the calendar based on their due dates. The feature provides an interactive interface to view details and navigate seamlessly.
+![calendar](https://github.com/user-attachments/assets/1cfa7c18-d475-4cf9-b745-6f55211f6c6e)
+
 
 # Features
 1. Display Assignments
@@ -25,8 +27,14 @@ Dynamic Task Adding: Tasks can be added manually for specific dates and saved lo
 Color-Coded Tags: Tags can be associated with assignments, and the calendar dynamically reflects the tag’s color on the respective date.
 
 # User Flow
+![calendar1](https://github.com/user-attachments/assets/dfa14fa5-6214-4527-8737-c88a4b421cc6)
+1. Knowtime navigation bar.
+2. The calendar is found within the Study tab of the navigation bar.
+3. Assignments are from registered classes are automatically populated.
+4. Navigate across months to see future or past assignments. 
+
 Loading Assignments:
-Assignments are fetched when the page loads.
+Assignments are fetched from registered courses when the page loads.
 Due dates are mapped to the correct days on the calendar.
 
 Displaying Assignments:
