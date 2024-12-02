@@ -1,6 +1,7 @@
 **Author**: Steven Chen
-
+![page](https://github.com/user-attachments/assets/da71992f-e238-4c94-96c6-858d5551d76a)
 # How to Sign Up
+
 Introduction
 This page details the process for new users to sign up and create an account. By signing up, users can access personalized features of the application.
 
