@@ -14,8 +14,12 @@
 6. Study time input field. Used to add tracked study time. 
 7. The Goal Grade input field. Enter a goal percentage to add a goal percent visualization to the chart. 
 
+## How to add study time for an assignment 
+1. First, select a course 
+2. Use the assignment drop down and select an assignment
+3. Use the study time input field to add tracked time. 
+4. Click add. 
 <img width="928" alt="image" src="https://github.com/user-attachments/assets/5b3ae178-7752-4d3e-97d3-9e7e6787cdee">
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/e056f5ea-33e9-4be9-bf2d-b4155fbb6780">
-
 
